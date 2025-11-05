@@ -1,0 +1,127 @@
+.colors{
+    background-color: white;
+    display: inline-block;
+    padding: 15px 15px;
+    border-radius: 3px;
+    border: 1px solid grey;
+}
+
+.colorOne {
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    color: red;
+    border: 1px solid grey;
+    border-radius: 3px;
+    margin-bottom: 10px;
+}
+.colorTwo {
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    color: blue;
+    border: 1px solid grey;
+    border-radius: 3px;
+    margin-bottom: 10px;
+}
+.colorThree {
+    width: 100px;
+    height: 100px;
+    background-color: yellow;
+    color: yellow;
+    border: 1px solid grey;
+    border-radius: 3px;
+    margin-bottom: 10px;
+}
+.colorFour {
+    width: 100px;
+    height: 100px;
+    background-color: purple;
+    color: purple;
+    border: 1px solid grey;
+    border-radius: 3px;
+    margin-bottom: 10px;
+}
+.colorFive {
+    width: 100px;
+    height: 100px;
+    background-color: white;
+    color: white;
+    border: 1px solid grey;
+    border-radius: 3px;
+    margin-bottom: 10px;
+}
+
+
+
+.shapes{
+    background-color: white;
+    display: inline-block;
+    padding: 15px 15px;
+    border-radius: 3px;
+    border: 1px solid grey;
+}
+
+.shapeOne {
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    color: red;
+    border: 1px solid grey;
+    border-radius: 3px;
+    margin-bottom: 10px;
+}
+.shapeTwo {
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    color: blue;
+    border: 1px solid grey;
+    border-radius: 3px;
+    margin-bottom: 10px;
+}
+.shapeThree {
+    width: 100px;
+    height: 100px;
+    background-color: yellow;
+    color: yellow;
+    border: 1px solid grey;
+    border-radius: 3px;
+    margin-bottom: 10px;
+}
+.shapeFour {
+    width: 100px;
+    height: 100px;
+    background-color: purple;
+    color: purple;
+    border: 1px solid grey;
+    border-radius: 3px;
+    margin-bottom: 10px;
+}
+.shapeFive {
+    width: 100px;
+    height: 100px;
+    background-color: white;
+    color: white;
+    border: 1px solid grey;
+    border-radius: 3px;
+    margin-bottom: 10px;
+}
+
+.rectangles {
+   display: grid;
+  grid-template-columns: repeat(3,600px); 
+  margin-bottom: 25px;
+}
+
+.rectangle {
+    background-color: white;
+    margin-bottom: 25px;
+    width: 400px;
+    height: 400px;
+    border: 1px solid grey;
+}
+.mana {
+    display: flex;
+    gap: 150px;
+}
